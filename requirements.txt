@@ -1,0 +1,3 @@
+kicad-review @ git+https://github.com/yus988/kicad-review.git@ccf5a54f7a387c9daf55014debd33305b7a17852
+numpy>=1.26
+kicad-python==0.9.3

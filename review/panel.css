@@ -1,0 +1,124 @@
+/* Only the assistant sidebar opts into the dark palette. */
+#codex {
+    background: #18171c;
+    color: #fdfdfd;
+    font-size: 10pt;
+}
+#codex #heading {
+    font-size: 14pt;
+    font-weight: bold;
+    border-left: 3px solid #ff0bc6;
+    padding-left: 8px;
+}
+#codex #keys, #codex #activity, #codex #target {
+    color: #c6c5c9;
+    font-size: 9pt;
+}
+#codex #destination, #codex #status {
+    color: #bbcbff;
+    font-weight: bold;
+}
+#codex button, #codex entry {
+    color: #fdfdfd;
+    background: #323135;
+    border: 1px solid #48474c;
+    border-radius: 8px;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+    min-height: 26px;
+    min-width: 20px;
+    padding: 2px 10px;
+}
+#codex button:hover { background: #45444c; }
+#codex button:checked { background: #27365e; border-color: #6d8fff; }
+#codex button:disabled { color: #96959e; background: #242329; border-color: #323135; }
+#codex button:focus, #codex entry:focus { border-color: #6d8fff; outline: none; }
+#codex button#reply:not(:disabled) { color: #bbcbff; background: #28314c; border-color: #485b91; }
+#codex button#reply:hover { background: #354774; }
+#codex button#send:not(:disabled), #codex button#apply:not(:disabled) {
+    background: #3c6cfd;
+    border-color: #3c6cfd;
+    color: white;
+    font-weight: bold;
+}
+#codex button#send:hover, #codex button#apply:hover { background: #547fff; }
+#codex button.recording { color: #ffbbef; background: #642253; border-color: #fd3bd0; }
+#codex entry, #codex textview { caret-color: #fdfdfd; }
+#codex entry > image, #codex entry placeholder { color: #b1b0b5; }
+#codex notebook, #codex #composer, #codex scrolledwindow.frame {
+    border: 1px solid #3a3940;
+    border-radius: 8px;
+    background: #222126;
+}
+#codex notebook header {
+    background: #29282f;
+    border-radius: 8px 8px 0 0;
+    border-bottom: 1px solid #3a3940;
+    box-shadow: none;
+}
+#codex notebook tab {
+    padding: 5px 16px;
+    min-height: 22px;
+    color: #b1b0b5;
+    box-shadow: none;
+}
+#codex notebook tab:checked { color: #fdfdfd; box-shadow: inset 0 -2px #ff0bc6; }
+#codex notebook stack, #codex textview, #codex textview text, #codex treeview {
+    color: #e9e9ec;
+    background: #222126;
+}
+#codex treeview header button {
+    color: #bcbac5;
+    font-size: 9pt;
+    padding: 1px 6px;
+    min-height: 21px;
+    border: none;
+    background: #2d2c33;
+    border-radius: 0;
+}
+#codex treeview { border: none; outline: none; }
+#codex treeview:hover { background: #323135; }
+#codex treeview:selected { color: #fdfdfd; background: #2a3d75; }
+#codex notebook scrolledwindow, #codex #composer scrolledwindow { border: none; }
+#codex #composer { border-color: #545361; }
+#codex selection { background: #3c6cfd; color: white; }
+#codex button#cancel-reply { padding: 0; min-height: 19px; min-width: 19px; border-radius: 10px; }
+#codex #composer.focused { border-color: #6d8fff; }
+#codex button#archives { font-size: 9pt; min-height: 20px; padding: 1px 7px; }
+#codex button#delete-thread:not(:disabled) { color: #ffadb9; }
+#codex #lock-notice, #codex #editor-notice, #codex #save-target {
+    padding: 6px 10px;
+    font-size: 9pt;
+}
+#codex #lock-notice { color: #ffda9d; background: #423226; }
+#codex #editor-notice { color: #bbcbff; background: #28314c; }
+#codex #save-target { color: #8ee7be; background: #1e3934; }
+#codex button#connection {
+    border-radius: 12px;
+    min-height: 20px;
+    padding: 2px 8px;
+    color: #c6c5c9;
+    font-size: 9pt;
+}
+#codex button#connection.online { color: #8ee7be; background: #1e3934; border-color: #315343; }
+#codex button#connection.notice { color: #ffda9d; background: #423226; border-color: #644c35; }
+#codex button#connection.busy { color: #bbcbff; background: #28314c; border-color: #485b91; }
+#codex button#notifications {
+    border: none;
+    background: transparent;
+    min-height: 22px;
+    padding: 2px;
+    color: #96959e;
+}
+#codex button#notifications:checked { color: #bbcbff; }
+#codex button#notifications:hover { background: #45444c; }
+#codex button#change-link {
+    font-size: 9pt;
+    padding: 2px 8px;
+    min-height: 21px;
+    color: #c5d3ff;
+    background: #28314c;
+    border-color: #39486c;
+}
+#codex button#change-link:hover { background: #354774; }
